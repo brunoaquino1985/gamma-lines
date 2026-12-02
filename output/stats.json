@@ -1,43 +1,43 @@
 {
-  "n_days": 109,
+  "n_days": 110,
   "walls": {
     "1": {
-      "toques": 213,
-      "rejeitou": 111,
-      "rompeu": 100,
+      "toques": 217,
+      "rejeitou": 114,
+      "rompeu": 101,
       "neutro": 2,
-      "taxa_rejeicao": 0.526
+      "taxa_rejeicao": 0.53
     },
     "2": {
-      "toques": 92,
-      "rejeitou": 49,
+      "toques": 93,
+      "rejeitou": 50,
       "rompeu": 41,
       "neutro": 2,
-      "taxa_rejeicao": 0.544
+      "taxa_rejeicao": 0.549
     },
     "3": {
-      "toques": 44,
-      "rejeitou": 22,
+      "toques": 45,
+      "rejeitou": 23,
       "rompeu": 21,
       "neutro": 1,
-      "taxa_rejeicao": 0.512
+      "taxa_rejeicao": 0.523
     }
   },
   "bands": {
-    "days": 109,
+    "days": 110,
     "inside": 67,
-    "taxa_dentro": 0.615
+    "taxa_dentro": 0.609
   },
   "poc": {
-    "days": 106,
-    "touched": 61,
-    "taxa_ima": 0.575
+    "days": 107,
+    "touched": 62,
+    "taxa_ima": 0.579
   },
   "va": {
     "open_inside": 38,
     "taxa_rotacao": 0.368,
-    "open_outside": 68,
-    "taxa_tendencia": 0.824
+    "open_outside": 69,
+    "taxa_tendencia": 0.826
   },
   "flip": {
     "crosses": 9,
@@ -45,11 +45,11 @@
   },
   "cond": {
     "pos": {
-      "toques": 180,
-      "rejeitou": 93,
-      "rompeu": 83,
+      "toques": 186,
+      "rejeitou": 98,
+      "rompeu": 84,
       "neutro": 4,
-      "taxa_rejeicao": 0.528
+      "taxa_rejeicao": 0.538
     },
     "neg": {
       "toques": 76,
@@ -66,18 +66,18 @@
       "taxa_rejeicao": 0.595
     },
     "vendedor": {
-      "toques": 176,
-      "rejeitou": 80,
-      "rompeu": 94,
+      "toques": 182,
+      "rejeitou": 85,
+      "rompeu": 95,
       "neutro": 2,
-      "taxa_rejeicao": 0.46
+      "taxa_rejeicao": 0.472
     }
   },
   "gaps": {
     "ate_300": {
-      "n": 31,
-      "fechou": 29,
-      "taxa_fechou": 0.935
+      "n": 32,
+      "fechou": 30,
+      "taxa_fechou": 0.938
     },
     "300_700": {
       "n": 35,
@@ -97,28 +97,28 @@
   },
   "hourly": {
     "9": {
-      "toques": 189,
-      "rejeitou": 105,
-      "rompeu": 84,
+      "toques": 191,
+      "rejeitou": 106,
+      "rompeu": 85,
       "neutro": 0,
-      "taxa_rejeicao": 0.556,
-      "vol_pct": 15.8
+      "taxa_rejeicao": 0.555,
+      "vol_pct": 15.7
     },
     "10": {
-      "toques": 70,
-      "rejeitou": 37,
+      "toques": 72,
+      "rejeitou": 39,
       "rompeu": 33,
       "neutro": 0,
-      "taxa_rejeicao": 0.529,
+      "taxa_rejeicao": 0.542,
       "vol_pct": 21.9
     },
     "11": {
-      "toques": 26,
-      "rejeitou": 8,
+      "toques": 27,
+      "rejeitou": 9,
       "rompeu": 18,
       "neutro": 0,
-      "taxa_rejeicao": 0.308,
-      "vol_pct": 16.0
+      "taxa_rejeicao": 0.333,
+      "vol_pct": 16.1
     },
     "12": {
       "toques": 23,
@@ -137,12 +137,12 @@
       "vol_pct": 8.3
     },
     "14": {
-      "toques": 8,
-      "rejeitou": 2,
+      "toques": 9,
+      "rejeitou": 3,
       "rompeu": 5,
       "neutro": 1,
-      "taxa_rejeicao": 0.286,
-      "vol_pct": 7.9
+      "taxa_rejeicao": 0.375,
+      "vol_pct": 8.0
     },
     "15": {
       "toques": 9,
@@ -178,5 +178,5 @@
     }
   },
   "desde": "2026-06-16",
-  "ate": "2026-11-30"
+  "ate": "2026-12-01"
 }
