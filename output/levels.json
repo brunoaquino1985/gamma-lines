@@ -1,120 +1,120 @@
 {
-  "session": "2026-12-02",
-  "ref": "2026-12-01",
+  "session": "2026-12-03",
+  "ref": "2026-12-02",
   "fut": "INDZ26",
-  "fut_settle": 175386.0,
-  "ibov_close": 174385.74513933918,
-  "bova11": 171.87,
-  "fator": 1.0057358751419825,
+  "fut_settle": 173540.0,
+  "ibov_close": 172625.31,
+  "bova11": 170.17,
+  "fator": 1.0052987015635193,
   "walls": [
+    {
+      "strike": 169000,
+      "width": 1,
+      "fut": 169895.481
+    },
+    {
+      "strike": 170000,
+      "width": 3,
+      "fut": 170900.779
+    },
     {
       "strike": 171000,
       "width": 2,
-      "fut": 171980.835
+      "fut": 171906.078
     },
     {
       "strike": 172000,
       "width": 1,
-      "fut": 172986.571
+      "fut": 172911.377
     },
     {
       "strike": 173000,
       "width": 1,
-      "fut": 173992.306
+      "fut": 173916.675
     },
     {
       "strike": 174000,
       "width": 1,
-      "fut": 174998.042
+      "fut": 174921.974
     },
     {
       "strike": 175000,
-      "width": 3,
-      "fut": 176003.778
+      "width": 2,
+      "fut": 175927.273
     },
     {
       "strike": 176000,
       "width": 1,
-      "fut": 177009.514
-    },
-    {
-      "strike": 177000,
-      "width": 1,
-      "fut": 178015.25
-    },
-    {
-      "strike": 178000,
-      "width": 2,
-      "fut": 179020.986
+      "fut": 176932.571
     }
   ],
   "midwalls": [
-    172483.703,
-    173489.438,
-    174495.174,
-    175500.91,
-    176506.646,
-    177512.382,
-    178518.118
+    170398.13,
+    171403.429,
+    172408.727,
+    173414.026,
+    174419.325,
+    175424.623,
+    176429.922
   ],
-  "gamma_flip": 169787.939,
-  "max_gamma": 185909.16,
-  "min_gamma": 161179.734,
+  "gamma_flip": 172252.941,
+  "max_gamma": 184646.56,
+  "min_gamma": 162086.36,
   "series": {
-    "bova": 724,
-    "ibov": 154
+    "bova": 679,
+    "ibov": 151
   },
   "prob": {
     "expiry": "2026-12-04",
-    "iv_atm": 0.296,
-    "p_up_expiry": 0.5534,
-    "sigma_day": 0.01865,
-    "band_up": 178656.53,
-    "band_down": 172115.47,
+    "iv_atm": 0.3067,
+    "p_up_expiry": 0.5289,
+    "sigma_day": 0.01932,
+    "band_up": 176892.36,
+    "band_down": 170187.64,
     "pct": {
-      "p10": 169754.5,
-      "p25": 172920.9,
-      "p50": 176087.3,
-      "p75": 179077.8,
-      "p90": 181716.4
+      "p10": 168072.9,
+      "p25": 171201.5,
+      "p50": 173808.6,
+      "p75": 176415.8,
+      "p90": 178675.3
     }
   },
   "flows": {
-    "vanna_1pct_mi": 30065.6,
-    "charm_day_mi": -19641.8
+    "vanna_1pct_mi": 28443.6,
+    "charm_day_mi": -17904.1
   },
   "flow": {
-    "last_session": "2026-11-27",
-    "estrangeiro_dia_mi": 1729.2,
-    "estrangeiro_5d_mi": -5593.9,
-    "estrangeiro_21d_mi": -13130.1,
-    "institucional_dia_mi": 970.6,
-    "pessoa_fisica_dia_mi": -716.1,
+    "last_session": "2026-11-30",
+    "estrangeiro_dia_mi": -431.1,
+    "estrangeiro_5d_mi": -3025.2,
+    "estrangeiro_21d_mi": -9349.1,
+    "institucional_dia_mi": 751.1,
+    "pessoa_fisica_dia_mi": 30.0,
     "lag_note": "defasagem de 2 pregões (dado público mais recente da B3)"
   },
   "vp": {
     "ticker": "WINZ26",
     "d1": {
-      "poc": 180500.0,
-      "vah": 181290.0,
-      "val": 177015.0,
-      "volume": 20989845
+      "poc": 174700.0,
+      "vah": 175570.0,
+      "val": 174215.0,
+      "volume": 18811391
     },
     "comp": {
       "days": 5,
       "poc": 178220.0,
-      "vah": 183095.0,
-      "val": 172970.0,
-      "volume": 105459096
+      "vah": 181260.0,
+      "val": 174615.0,
+      "volume": 103639127
     }
   },
   "bt": {
-    "n_days": 110,
+    "n_days": 111,
     "walls": {
       "1": {
-        "toques": 217,
-        "rejeitou": 114,
-        "rompeu": 101,
+        "toques": 219,
+        "rejeitou": 115,
+        "rompeu": 102,
         "neutro": 2,
         "taxa_rejeicao": 0.53
       },
@@ -126,28 +126,28 @@
         "taxa_rejeicao": 0.549
       },
       "3": {
-        "toques": 45,
-        "rejeitou": 23,
+        "toques": 46,
+        "rejeitou": 24,
         "rompeu": 21,
         "neutro": 1,
-        "taxa_rejeicao": 0.523
+        "taxa_rejeicao": 0.533
       }
     },
     "bands": {
-      "days": 110,
-      "inside": 67,
-      "taxa_dentro": 0.609
+      "days": 111,
+      "inside": 68,
+      "taxa_dentro": 0.613
     },
     "poc": {
-      "days": 107,
+      "days": 108,
       "touched": 62,
-      "taxa_ima": 0.579
+      "taxa_ima": 0.574
     },
     "va": {
       "open_inside": 38,
       "taxa_rotacao": 0.368,
-      "open_outside": 69,
-      "taxa_tendencia": 0.826
+      "open_outside": 70,
+      "taxa_tendencia": 0.829
     },
     "flip": {
       "crosses": 9,
@@ -155,11 +155,11 @@
     },
     "cond": {
       "pos": {
-        "toques": 186,
-        "rejeitou": 98,
-        "rompeu": 84,
+        "toques": 189,
+        "rejeitou": 100,
+        "rompeu": 85,
         "neutro": 4,
-        "taxa_rejeicao": 0.538
+        "taxa_rejeicao": 0.541
       },
       "neg": {
         "toques": 76,
@@ -176,11 +176,11 @@
         "taxa_rejeicao": 0.595
       },
       "vendedor": {
-        "toques": 182,
-        "rejeitou": 85,
-        "rompeu": 95,
+        "toques": 185,
+        "rejeitou": 87,
+        "rompeu": 96,
         "neutro": 2,
-        "taxa_rejeicao": 0.472
+        "taxa_rejeicao": 0.475
       }
     },
     "gaps": {
@@ -190,9 +190,9 @@
         "taxa_fechou": 0.938
       },
       "300_700": {
-        "n": 35,
-        "fechou": 29,
-        "taxa_fechou": 0.829
+        "n": 36,
+        "fechou": 30,
+        "taxa_fechou": 0.833
       },
       "700_1500": {
         "n": 28,
@@ -207,27 +207,27 @@
     },
     "hourly": {
       "9": {
-        "toques": 191,
-        "rejeitou": 106,
+        "toques": 192,
+        "rejeitou": 107,
         "rompeu": 85,
         "neutro": 0,
-        "taxa_rejeicao": 0.555,
+        "taxa_rejeicao": 0.557,
         "vol_pct": 15.7
       },
       "10": {
-        "toques": 72,
-        "rejeitou": 39,
+        "toques": 73,
+        "rejeitou": 40,
         "rompeu": 33,
         "neutro": 0,
-        "taxa_rejeicao": 0.542,
+        "taxa_rejeicao": 0.548,
         "vol_pct": 21.9
       },
       "11": {
-        "toques": 27,
+        "toques": 28,
         "rejeitou": 9,
-        "rompeu": 18,
+        "rompeu": 19,
         "neutro": 0,
-        "taxa_rejeicao": 0.333,
+        "taxa_rejeicao": 0.321,
         "vol_pct": 16.1
       },
       "12": {
@@ -288,6 +288,6 @@
       }
     },
     "desde": "2026-06-16",
-    "ate": "2026-12-01"
+    "ate": "2026-12-02"
   }
 }
