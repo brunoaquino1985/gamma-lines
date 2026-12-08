@@ -1,0 +1,72 @@
+{
+ "v": 2,
+ "session": "2026-12-07",
+ "open": 170460.0,
+ "high": 172885.0,
+ "low": 168870.0,
+ "close": 169540.0,
+ "regime": "neg",
+ "fluxo": "vendedor",
+ "vol_h": {
+  "9": 2064243,
+  "10": 3490145,
+  "11": 4297730,
+  "12": 1957926,
+  "13": 1470530,
+  "14": 1456211,
+  "15": 2185409,
+  "16": 2425113,
+  "17": 1291919,
+  "18": 256571
+ },
+ "walls": [
+  {
+   "outcome": "rejeitou",
+   "side": "acima",
+   "mfe": 515.6,
+   "hora": 1617,
+   "width": 1,
+   "level": 169704.441
+  },
+  {
+   "outcome": "rompeu",
+   "side": "abaixo",
+   "mfe": 258.6,
+   "hora": 903,
+   "width": 3,
+   "level": 170708.609
+  },
+  {
+   "outcome": "rejeitou",
+   "side": "abaixo",
+   "mfe": 512.8,
+   "hora": 1000,
+   "width": 2,
+   "level": 171712.778
+  },
+  {
+   "outcome": "rejeitou",
+   "side": "abaixo",
+   "mfe": 626.9,
+   "hora": 1130,
+   "width": 2,
+   "level": 172716.946
+  }
+ ],
+ "bands": {
+  "inside": true,
+  "broke_up": false,
+  "broke_down": false
+ },
+ "flip": {
+  "crossed_down": false,
+  "extra_drop": null
+ },
+ "poc": {
+  "touched": true
+ },
+ "va": {
+  "open_inside": false,
+  "close_inside": false
+ }
+}
