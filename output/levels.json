@@ -1,122 +1,122 @@
 {
-  "session": "2026-12-15",
-  "ref": "2026-12-14",
+  "session": "2026-12-16",
+  "ref": "2026-12-15",
   "fut": "INDZ26",
-  "fut_settle": 163838.0,
-  "ibov_close": 163550.43,
-  "bova11": 161.5,
-  "fator": 1.001758295591152,
+  "fut_settle": 162747.0,
+  "ibov_close": 162662.40113602983,
+  "bova11": 160.3,
+  "fator": 1.0005200886214598,
   "walls": [
     {
+      "strike": 159000,
+      "width": 1,
+      "fut": 159082.694
+    },
+    {
       "strike": 160000,
-      "width": 2,
-      "fut": 160281.327
+      "width": 1,
+      "fut": 160083.214
     },
     {
       "strike": 161000,
       "width": 1,
-      "fut": 161283.086
+      "fut": 161083.734
     },
     {
       "strike": 162000,
-      "width": 2,
-      "fut": 162284.844
+      "width": 3,
+      "fut": 162084.254
     },
     {
       "strike": 163000,
       "width": 1,
-      "fut": 163286.602
+      "fut": 163084.774
     },
     {
       "strike": 164000,
-      "width": 1,
-      "fut": 164288.36
+      "width": 2,
+      "fut": 164085.295
     },
     {
       "strike": 165000,
-      "width": 3,
-      "fut": 165290.119
+      "width": 2,
+      "fut": 165085.815
     },
     {
       "strike": 166000,
       "width": 1,
-      "fut": 166291.877
-    },
-    {
-      "strike": 167000,
-      "width": 1,
-      "fut": 167293.635
+      "fut": 166086.335
     }
   ],
   "midwalls": [
-    160782.206,
-    161783.965,
-    162785.723,
-    163787.481,
-    164789.24,
-    165790.998,
-    166792.756
+    159582.954,
+    160583.474,
+    161583.994,
+    162584.514,
+    163585.034,
+    164585.555,
+    165586.075
   ],
-  "gamma_flip": 170193.478,
-  "max_gamma": 176289.688,
-  "min_gamma": 160233.564,
+  "gamma_flip": null,
+  "max_gamma": 182276.64,
+  "min_gamma": 161119.53,
   "series": {
-    "bova": 722,
-    "ibov": 126
+    "bova": 820,
+    "ibov": 154
   },
   "prob": {
     "expiry": "2026-12-18",
-    "iv_atm": 0.4788,
-    "p_up_expiry": 0.4925,
-    "sigma_day": 0.03016,
-    "band_up": 168779.131,
-    "band_down": 158896.869,
+    "iv_atm": 0.8267,
+    "p_up_expiry": 0.5147,
+    "sigma_day": 0.05208,
+    "band_up": 171222.437,
+    "band_down": 154271.563,
     "pct": {
-      "p10": 153918.6,
-      "p25": 158513.2,
-      "p50": 163764.2,
-      "p75": 169343.3,
-      "p90": 174758.4
+      "p10": 147922.6,
+      "p25": 155106.5,
+      "p50": 163106.7,
+      "p75": 171270.2,
+      "p90": 178780.6
     }
   },
   "flows": {
-    "vanna_1pct_mi": 10820.7,
-    "charm_day_mi": -47182.3
+    "vanna_1pct_mi": 11351.4,
+    "charm_day_mi": -47516.2
   },
   "flow": {
-    "last_session": "2026-12-10",
-    "estrangeiro_dia_mi": -1768.5,
-    "estrangeiro_5d_mi": -7783.3,
-    "estrangeiro_21d_mi": -14285.7,
-    "institucional_dia_mi": 984.8,
-    "pessoa_fisica_dia_mi": 598.2,
+    "last_session": "2026-12-14",
+    "estrangeiro_dia_mi": -1908.9,
+    "estrangeiro_5d_mi": -9486.8,
+    "estrangeiro_21d_mi": -18119.4,
+    "institucional_dia_mi": 1601.9,
+    "pessoa_fisica_dia_mi": 225.5,
     "lag_note": "defasagem de 2 pregões (dado público mais recente da B3)"
   },
   "vp": {
     "ticker": "WINZ26",
     "d1": {
-      "poc": 163850.0,
-      "vah": 164540.0,
-      "val": 163650.0,
-      "volume": 15292899
+      "poc": 163575.0,
+      "vah": 163935.0,
+      "val": 163195.0,
+      "volume": 15978607
     },
     "comp": {
       "days": 5,
       "poc": 165400.0,
-      "vah": 168620.0,
-      "val": 165335.0,
-      "volume": 79650406
+      "vah": 168860.0,
+      "val": 163990.0,
+      "volume": 80377481
     }
   },
   "bt": {
-    "n_days": 119,
+    "n_days": 120,
     "walls": {
       "1": {
-        "toques": 230,
-        "rejeitou": 123,
+        "toques": 232,
+        "rejeitou": 125,
         "rompeu": 105,
         "neutro": 2,
-        "taxa_rejeicao": 0.539
+        "taxa_rejeicao": 0.543
       },
       "2": {
         "toques": 100,
@@ -134,18 +134,18 @@
       }
     },
     "bands": {
-      "days": 119,
-      "inside": 75,
-      "taxa_dentro": 0.63
+      "days": 120,
+      "inside": 76,
+      "taxa_dentro": 0.633
     },
     "poc": {
-      "days": 116,
-      "touched": 66,
-      "taxa_ima": 0.569
+      "days": 117,
+      "touched": 67,
+      "taxa_ima": 0.573
     },
     "va": {
-      "open_inside": 39,
-      "taxa_rotacao": 0.359,
+      "open_inside": 40,
+      "taxa_rotacao": 0.35,
       "open_outside": 77,
       "taxa_tendencia": 0.831
     },
@@ -162,11 +162,11 @@
         "taxa_rejeicao": 0.545
       },
       "neg": {
-        "toques": 95,
-        "rejeitou": 54,
+        "toques": 97,
+        "rejeitou": 56,
         "rompeu": 41,
         "neutro": 0,
-        "taxa_rejeicao": 0.568
+        "taxa_rejeicao": 0.577
       },
       "comprador": {
         "toques": 171,
@@ -176,18 +176,18 @@
         "taxa_rejeicao": 0.595
       },
       "vendedor": {
-        "toques": 208,
-        "rejeitou": 103,
+        "toques": 210,
+        "rejeitou": 105,
         "rompeu": 103,
         "neutro": 2,
-        "taxa_rejeicao": 0.5
+        "taxa_rejeicao": 0.505
       }
     },
     "gaps": {
       "ate_300": {
-        "n": 32,
-        "fechou": 30,
-        "taxa_fechou": 0.938
+        "n": 33,
+        "fechou": 31,
+        "taxa_fechou": 0.939
       },
       "300_700": {
         "n": 38,
@@ -207,19 +207,19 @@
     },
     "hourly": {
       "9": {
-        "toques": 201,
-        "rejeitou": 114,
+        "toques": 202,
+        "rejeitou": 115,
         "rompeu": 87,
         "neutro": 0,
-        "taxa_rejeicao": 0.567,
+        "taxa_rejeicao": 0.569,
         "vol_pct": 15.5
       },
       "10": {
-        "toques": 79,
-        "rejeitou": 43,
+        "toques": 80,
+        "rejeitou": 44,
         "rompeu": 36,
         "neutro": 0,
-        "taxa_rejeicao": 0.544,
+        "taxa_rejeicao": 0.55,
         "vol_pct": 21.6
       },
       "11": {
@@ -284,10 +284,10 @@
         "rompeu": 0,
         "neutro": 2,
         "taxa_rejeicao": 1.0,
-        "vol_pct": 1.0
+        "vol_pct": 1.1
       }
     },
     "desde": "2026-06-16",
-    "ate": "2026-12-14"
+    "ate": "2026-12-15"
   }
 }
