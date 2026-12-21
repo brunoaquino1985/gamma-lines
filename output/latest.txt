@@ -18,30 +18,29 @@ BEGIN
   clPoc := clFuchsia;
   clVA := clSilver;
 
-  if ((Date = ELDate(2026, 12, 18)) and ((GetAsset() = "WINFUT") or (GetAsset() = "INDFUT") or (GetAsset() = "WING27") or (GetAsset() = "INDG27"))) then
+  if ((Date = ELDate(2026, 12, 21)) and ((GetAsset() = "WINFUT") or (GetAsset() = "INDFUT") or (GetAsset() = "WING27") or (GetAsset() = "INDG27"))) then
     begin
-      HorizontalLineCustom(165072.417, clWall, 1, psSolid, "WALL * 165.072", 10, tpTopRight);
-      HorizontalLineCustom(166091.382, clWall, 2, psSolid, "WALL ** 166.091", 10, tpTopRight);
-      HorizontalLineCustom(167110.348, clWall, 1, psSolid, "WALL * 167.110", 10, tpTopRight);
-      HorizontalLineCustom(168129.313, clWall, 3, psSolid, "WALL *** 168.129", 10, tpTopRight);
-      HorizontalLineCustom(169148.279, clWall, 2, psSolid, "WALL ** 169.148", 10, tpTopRight);
-      HorizontalLineCustom(170167.244, clWall, 1, psSolid, "WALL * 170.167", 10, tpTopRight);
-      HorizontalLineCustom(171186.210, clWall, 1, psSolid, "WALL * 171.186", 10, tpTopRight);
-      HorizontalLineCustom(172205.175, clWall, 1, psSolid, "WALL * 172.205", 10, tpTopRight);
-      HorizontalLineCustom(165581.899, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(166600.865, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(167619.831, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(168638.796, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(169657.762, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(170676.727, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(171695.693, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
-      HorizontalLineCustom(181944.792, clMaxGamma, 3, psSolid, "MAX GAMMA 181.945", 10, tpTopRight);
-      HorizontalLineCustom(159243.732, clMinGamma, 3, psSolid, "MIN GAMMA 159.244", 10, tpTopRight);
-      HorizontalLineCustom(170915.414, clFlip, 2, psSolid, "GAMMA FLIP 170.915", 10, tpTopRight);
-      HorizontalLineCustom(170054.061, clBanda, 1, psDash, "BANDA +1DP 170.054", 10, tpTopRight);
-      HorizontalLineCustom(166257.939, clBanda, 1, psDash, "BANDA -1DP 166.258", 10, tpTopRight);
-      HorizontalLineCustom(168185.000, clPoc, 2, psSolid, "POC 168.185", 10, tpTopRight);
-      HorizontalLineCustom(168560.000, clVA, 3, psDash, "VAH 168.560", 10, tpTopRight);
-      HorizontalLineCustom(167795.000, clVA, 3, psDash, "VAL 167.795", 10, tpTopRight);
+      HorizontalLineCustom(164777.109, clWall, 1, psSolid, "WALL * 164.777", 10, tpTopRight);
+      HorizontalLineCustom(165794.252, clWall, 2, psSolid, "WALL ** 165.794", 10, tpTopRight);
+      HorizontalLineCustom(166811.395, clWall, 1, psSolid, "WALL * 166.811", 10, tpTopRight);
+      HorizontalLineCustom(167828.537, clWall, 3, psSolid, "WALL *** 167.829", 10, tpTopRight);
+      HorizontalLineCustom(168845.680, clWall, 2, psSolid, "WALL ** 168.846", 10, tpTopRight);
+      HorizontalLineCustom(169862.823, clWall, 1, psSolid, "WALL * 169.863", 10, tpTopRight);
+      HorizontalLineCustom(170879.965, clWall, 1, psSolid, "WALL * 170.880", 10, tpTopRight);
+      HorizontalLineCustom(171897.108, clWall, 1, psSolid, "WALL * 171.897", 10, tpTopRight);
+      HorizontalLineCustom(165285.681, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(166302.823, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(167319.966, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(168337.109, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(169354.251, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(170371.394, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(171388.537, clMidWall, 1, psSolid, "mid", 8, tpTopRight);
+      HorizontalLineCustom(186023.228, clMaxGamma, 3, psSolid, "MAX GAMMA 186.023", 10, tpTopRight);
+      HorizontalLineCustom(161846.924, clMinGamma, 3, psSolid, "MIN GAMMA 161.847", 10, tpTopRight);
+      HorizontalLineCustom(169747.577, clBanda, 1, psDash, "BANDA +1DP 169.748", 10, tpTopRight);
+      HorizontalLineCustom(166034.423, clBanda, 1, psDash, "BANDA -1DP 166.034", 10, tpTopRight);
+      HorizontalLineCustom(167550.000, clPoc, 2, psSolid, "POC 167.550", 10, tpTopRight);
+      HorizontalLineCustom(168180.000, clVA, 3, psDash, "VAH 168.180", 10, tpTopRight);
+      HorizontalLineCustom(167155.000, clVA, 3, psDash, "VAL 167.155", 10, tpTopRight);
     end;
 END;
