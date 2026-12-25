@@ -18,7 +18,7 @@ BEGIN
   clPoc := clFuchsia;
   clVA := clSilver;
 
-  if ((Date = ELDate(2026, 12, 24)) and ((GetAsset() = "WINFUT") or (GetAsset() = "INDFUT") or (GetAsset() = "WING27") or (GetAsset() = "INDG27"))) then
+  if ((Date = ELDate(2026, 12, 25)) and ((GetAsset() = "WINFUT") or (GetAsset() = "INDFUT") or (GetAsset() = "WING27") or (GetAsset() = "INDG27"))) then
     begin
       HorizontalLineCustom(165654.630, clWall, 2, psSolid, "WALL ** 165.655", 10, tpTopRight);
       HorizontalLineCustom(166670.916, clWall, 1, psSolid, "WALL * 166.671", 10, tpTopRight);
