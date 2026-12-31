@@ -1,10 +1,10 @@
 {
-  "n_days": 127,
+  "n_days": 128,
   "walls": {
     "1": {
-      "toques": 241,
-      "rejeitou": 130,
-      "rompeu": 108,
+      "toques": 243,
+      "rejeitou": 131,
+      "rompeu": 109,
       "neutro": 3,
       "taxa_rejeicao": 0.546
     },
@@ -24,18 +24,18 @@
     }
   },
   "bands": {
-    "days": 127,
-    "inside": 80,
-    "taxa_dentro": 0.63
+    "days": 128,
+    "inside": 81,
+    "taxa_dentro": 0.633
   },
   "poc": {
-    "days": 124,
-    "touched": 74,
-    "taxa_ima": 0.597
+    "days": 125,
+    "touched": 75,
+    "taxa_ima": 0.6
   },
   "va": {
-    "open_inside": 45,
-    "taxa_rotacao": 0.333,
+    "open_inside": 46,
+    "taxa_rotacao": 0.348,
     "open_outside": 79,
     "taxa_tendencia": 0.835
   },
@@ -45,11 +45,11 @@
   },
   "cond": {
     "pos": {
-      "toques": 196,
-      "rejeitou": 105,
-      "rompeu": 87,
+      "toques": 198,
+      "rejeitou": 106,
+      "rompeu": 88,
       "neutro": 4,
-      "taxa_rejeicao": 0.547
+      "taxa_rejeicao": 0.546
     },
     "neg": {
       "toques": 106,
@@ -59,11 +59,11 @@
       "taxa_rejeicao": 0.571
     },
     "comprador": {
-      "toques": 173,
-      "rejeitou": 101,
-      "rompeu": 69,
+      "toques": 175,
+      "rejeitou": 102,
+      "rompeu": 70,
       "neutro": 3,
-      "taxa_rejeicao": 0.594
+      "taxa_rejeicao": 0.593
     },
     "vendedor": {
       "toques": 225,
@@ -80,9 +80,9 @@
       "taxa_fechou": 0.941
     },
     "300_700": {
-      "n": 42,
-      "fechou": 34,
-      "taxa_fechou": 0.81
+      "n": 43,
+      "fechou": 35,
+      "taxa_fechou": 0.814
     },
     "700_1500": {
       "n": 34,
@@ -97,9 +97,9 @@
   },
   "hourly": {
     "9": {
-      "toques": 213,
-      "rejeitou": 123,
-      "rompeu": 90,
+      "toques": 215,
+      "rejeitou": 124,
+      "rompeu": 91,
       "neutro": 0,
       "taxa_rejeicao": 0.577,
       "vol_pct": 15.6
@@ -178,5 +178,5 @@
     }
   },
   "desde": "2026-06-16",
-  "ate": "2026-12-29"
+  "ate": "2026-12-30"
 }
